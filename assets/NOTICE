@@ -1,0 +1,23 @@
+PrintBridge 0.1.0, based on Pocket 1005 1.3
+This program is free software under the GNU GPL, version 2 or later.
+It comes without warranty. The APK includes source and build scripts in assets/source.zip.
+
+Jbig.java is a Java adaptation of the JBIG-KIT 2.1 arithmetic encoder and
+single-layer image encoder by Markus Kuhn, distributed under GPL-2.0-or-later.
+Copyright 1995-2014 -- Markus Kuhn
+https://www.cl.cam.ac.uk/~mgk25/jbigkit/
+Xqx.java is a Java adaptation of parts of foo2xqx.c, foo2xqx-wrapper.in and
+xqx.h by Rick Richardson and contributors, originally based on Robert
+Szalai's pbmtozjs, distributed under GPL-2.0-or-later.
+Copyright (C) 2003-2006 Rick Richardson (foo2xqx-wrapper.in)
+Copyright (C) 2003-2006 Rick Richardson (foo2zjs-wrapper.in)
+Zjs.java adapts the monochrome HP variants in foo2zjs.c, zjs.h and
+foo2zjs-wrapper.in by Robert Szalai, Rick Richardson and contributors.
+The new Java code uses the same GPL-2.0-or-later terms.
+https://github.com/OpenPrinting/foo2zjs
+
+PrintBridge adds multiple local printer profiles, IPP capability negotiation,
+raster and page description language writers, and a separate Android service.
+This version was developed with AI assistance.
+HP, LaserJet, Android and TP-Link are trademarks of their respective owners.
+This independent app is not affiliated with those companies.
