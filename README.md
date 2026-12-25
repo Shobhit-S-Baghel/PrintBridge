@@ -1,4 +1,5 @@
 # PrintBridge
+[![Download APK](https://img.shields.io/badge/Download-Android%20APK-2EA44F?style=for-the-badge&logo=android&logoColor=white)](https://github.com/YOUR_USERNAME/PrintBridge/releases/download/v0.1.0/PrintBridge.apk)
 
 **Android 8+ · Local network printing · 0.1.0 preview · GPL-2.0-or-later**
 
